@@ -481,15 +481,14 @@
     },
     "match-10": {
       "going": [
-        "Peter"
+        "Peter",
+        "Rohit"
       ],
       "cantGo": [
         "Ajay",
         "Benjamin"
       ],
-      "tbc": [
-        "Rohit"
-      ],
+      "tbc": [],
       "pending": [
         "CC",
         "Daniel",
