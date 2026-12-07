@@ -462,7 +462,6 @@
     },
     "match-9": {
       "going": [
-        "Peter",
         "Rohit"
       ],
       "cantGo": [
@@ -473,7 +472,8 @@
         "Daniel",
         "James",
         "CC",
-        "Brandon"
+        "Brandon",
+        "Peter"
       ],
       "tbc": [
         "Hojeong"
