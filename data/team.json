@@ -487,12 +487,13 @@
       "going": [
         "Peter",
         "Rohit",
-        "Brandon",
         "James",
         "Ajay",
         "Benjamin"
       ],
-      "cantGo": [],
+      "cantGo": [
+        "Brandon"
+      ],
       "tbc": [],
       "pending": [
         "CC",
