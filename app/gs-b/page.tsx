@@ -375,6 +375,9 @@ export default function GrahamSpicerBPage() {
     if (subName === 'Kostiantyn' || subName === 'Kostlantyn') {
       return 'https://sdttl.ttleagues.com/league/4624/player/96299d34-ce79-4943-ad75-349e05760f50';
     }
+    if (subName === 'Rohit' || subName === 'Rohit Kumar') {
+      return 'https://sdttl.ttleagues.com/league/4624/player/ba0cd9e3-58b9-4ffa-8b14-1b42797a3a2c';
+    }
     return '';
   };
 
