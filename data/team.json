@@ -457,7 +457,8 @@
         "Daniel",
         "Kit",
         "Hojeong",
-        "Brandon"
+        "Brandon",
+        "Nansen"
       ]
     },
     "match-9": {
@@ -478,7 +479,9 @@
       "tbc": [
         "Hojeong"
       ],
-      "pending": []
+      "pending": [
+        "Nansen"
+      ]
     },
     "match-10": {
       "going": [
@@ -486,18 +489,18 @@
         "Rohit",
         "Brandon",
         "James",
-        "Ajay"
-      ],
-      "cantGo": [
+        "Ajay",
         "Benjamin"
       ],
+      "cantGo": [],
       "tbc": [],
       "pending": [
         "CC",
         "Daniel",
         "Kit",
         "Kostiantyn",
-        "Hojeong"
+        "Hojeong",
+        "Nansen"
       ]
     },
     "match-11": {
@@ -516,7 +519,8 @@
         "Peter",
         "Kostiantyn",
         "Hojeong",
-        "Brandon"
+        "Brandon",
+        "Nansen"
       ]
     },
     "match-12": {
@@ -535,7 +539,8 @@
         "Benjamin",
         "Kostiantyn",
         "Hojeong",
-        "Brandon"
+        "Brandon",
+        "Nansen"
       ]
     },
     "match-13": {
@@ -555,7 +560,8 @@
         "Peter",
         "Kostiantyn",
         "Hojeong",
-        "Brandon"
+        "Brandon",
+        "Nansen"
       ]
     },
     "match-14": {
@@ -574,7 +580,8 @@
         "Benjamin",
         "Kostiantyn",
         "Hojeong",
-        "Brandon"
+        "Brandon",
+        "Nansen"
       ]
     },
     "match-15": {
@@ -593,7 +600,8 @@
         "Benjamin",
         "Kostiantyn",
         "Hojeong",
-        "Brandon"
+        "Brandon",
+        "Nansen"
       ]
     },
     "match-16": {
@@ -612,7 +620,8 @@
         "Benjamin",
         "Kostiantyn",
         "Hojeong",
-        "Brandon"
+        "Brandon",
+        "Nansen"
       ]
     },
     "match-17": {
@@ -631,7 +640,8 @@
         "Benjamin",
         "Kostiantyn",
         "Hojeong",
-        "Brandon"
+        "Brandon",
+        "Nansen"
       ]
     },
     "match-18": {
@@ -650,7 +660,8 @@
         "Benjamin",
         "Kostiantyn",
         "Hojeong",
-        "Brandon"
+        "Brandon",
+        "Nansen"
       ]
     },
     "knockout-cup-oct19": {
@@ -708,7 +719,8 @@
         "Ajay",
         "Benjamin",
         "Kostiantyn",
-        "Hojeong"
+        "Hojeong",
+        "Nansen"
       ]
     }
   },
