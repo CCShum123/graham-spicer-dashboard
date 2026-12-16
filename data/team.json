@@ -487,12 +487,12 @@
       "going": [
         "Peter",
         "Rohit",
-        "James",
         "Ajay",
         "Benjamin"
       ],
       "cantGo": [
-        "Brandon"
+        "Brandon",
+        "James"
       ],
       "tbc": [],
       "pending": [
