@@ -67,6 +67,39 @@ export default function GrahamSpicerBPage() {
         if (!res.ok) throw new Error(`API status: ${res.status}`);
         const json = await res.json();
         if (json.success && json.data) {
+          // Ensure "Nansen Lin" is in the players list
+          const existingPlayers = json.data.players || [];
+          const hasNansen = existingPlayers.some(
+            (p: any) => p.subName === 'Nansen' || p.name === 'Nansen Lin'
+          );
+          if (!hasNansen) {
+            const maxNum = existingPlayers.reduce((max: number, p: any) => {
+              const n = parseInt(p.number, 10);
+              return !isNaN(n) && n > max ? n : max;
+            }, 0);
+            json.data.players = [
+              ...existingPlayers,
+              {
+                number: maxNum + 1,
+                subName: 'Nansen',
+                name: 'Nansen Lin',
+              },
+            ];
+          }
+
+          // Update 14 Dec 2026 fixture to 15 Dec 2026
+          const baseFixtures = (json.data.fixtures || []).map((f: any) => {
+            const monthUpper = String(f.month || '').toUpperCase();
+            if (Number(f.date) === 14 && (monthUpper === 'DEC' || monthUpper === 'DECEMBER') && Number(f.year || 2026) === 2026) {
+              return {
+                ...f,
+                day: 'Tue',
+                date: 15,
+              };
+            }
+            return f;
+          });
+
           const extraFixtures = [
             {
               id: 'knockout-cup-oct19',
@@ -90,8 +123,8 @@ export default function GrahamSpicerBPage() {
               venue: 'Graham Spicer Table Tennis Club',
               venueAddress: 'Graham Spicer Institute, 15 Dukes Avenue, KT3 4HL',
               day: 'Mon',
-              date: 30,
-              month: 'NOV',
+              date: 21,
+              month: 'DEC',
               year: 2026,
               time: '19:30',
               type: 'HOME'
@@ -112,7 +145,7 @@ export default function GrahamSpicerBPage() {
             }
           ];
 
-          const combinedFixtures = [...(json.data.fixtures || []), ...extraFixtures].sort((a: any, b: any) => {
+          const combinedFixtures = [...baseFixtures, ...extraFixtures].sort((a: any, b: any) => {
             const dateA = new Date(`${a.month} ${a.date} ${a.year}`);
             const dateB = new Date(`${b.month} ${b.date} ${b.year}`);
             return dateA.getTime() - dateB.getTime();
@@ -165,6 +198,21 @@ export default function GrahamSpicerBPage() {
                     tbc: [],
                     pending: [...oldTbc, ...missing],
                   };
+                } else {
+                  const going = existing.going || [];
+                  const cantGo = existing.cantGo || [];
+                  const tbc = existing.tbc || [];
+                  const pending = existing.pending || [];
+                  const accounted = new Set([...going, ...cantGo, ...tbc, ...pending]);
+                  const missing = allPlayerNames.filter((n: string) => !accounted.has(n));
+                  if (missing.length > 0) {
+                    normalizedMap[f.id] = {
+                      going,
+                      cantGo,
+                      tbc,
+                      pending: [...pending, ...missing],
+                    };
+                  }
                 }
               } else if (!existing) {
                 normalizedMap[f.id] = { going: [], cantGo: [], tbc: [...allPlayerNames], pending: [] };
