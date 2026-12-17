@@ -706,12 +706,12 @@
     "knockout-cup-nov30": {
       "going": [
         "Peter",
-        "Rohit",
-        "Ajay"
+        "Rohit"
       ],
       "cantGo": [
         "Kit",
-        "Brandon"
+        "Brandon",
+        "Ajay"
       ],
       "tbc": [],
       "pending": [
