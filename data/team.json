@@ -506,7 +506,8 @@
     },
     "match-11": {
       "going": [
-        "Rohit"
+        "Rohit",
+        "Nansen"
       ],
       "cantGo": [
         "Ajay",
@@ -521,8 +522,7 @@
         "Peter",
         "Kostiantyn",
         "Hojeong",
-        "Brandon",
-        "Nansen"
+        "Brandon"
       ]
     },
     "match-12": {
